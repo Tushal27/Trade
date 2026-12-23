@@ -466,5 +466,17 @@
     "r_multiple": 13.61,
     "opened_at": "2026-12-02T17:53:33+00:00",
     "closed_at": "2026-12-19T20:27:39+00:00"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "side": "SHORT",
+    "entry": 45857.7,
+    "stop": 46680.25726957099,
+    "target": null,
+    "exit_price": 46680.25726957099,
+    "outcome": "STOP_HIT",
+    "r_multiple": -1.0,
+    "opened_at": "2026-12-21T07:56:15+00:00",
+    "closed_at": "2026-12-23T01:12:47+00:00"
   }
 ]
